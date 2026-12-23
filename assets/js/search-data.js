@@ -23,28 +23,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/people/";
-          },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
           title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
@@ -74,15 +53,27 @@ ninja.data = [{
             },},{id: "news-i-m-delighted-to-share-that-i-ve-been-appointed-as-the-co-chair-of-the-ieee-grss-image-analysis-and-data-fusion-technical-committee-iadf-tc-of-the-ieee-geoscience-and-remote-sensing-society",
           title: 'I’m delighted to share that I’ve been appointed as the Co-Chair of the...',
           description: "",
+          section: "News",},{id: "news-our-outcome-paper-on-the-2025-ieee-grss-data-fusion-contest-was-published-in-ieee-jstars",
+          title: 'Our outcome paper on the 2025 IEEE GRSS Data Fusion Contest was published...',
+          description: "",
           section: "News",},{id: "news-excited-to-announce-that-our-paper-lemma-laplacian-pyramids-for-efficient-marine-semantic-segmentation-is-accepted-at-cvpr-2026-workshop-macvi-full-paper",
           title: 'Excited to announce that our paper “LEMMA: Laplacian pyramids for Efficient Marine SeMAntic...',
+          description: "",
+          section: "News",},{id: "news-i-joined-the-department-of-electronics-and-communication-engineering-at-nit-patna-as-associate-professor",
+          title: 'I joined the Department of Electronics and Communication Engineering at NIT Patna as...',
+          description: "",
+          section: "News",},{id: "news-i-co-organized-the-5th-ieee-grss-iadf-school-on-computer-vision-for-earth-observation-held-september-8-11-2026-at-the-university-of-sannio-in-benevento-italy",
+          title: 'I co-organized the 5th IEEE GRSS IADF School on Computer Vision for Earth...',
+          description: "",
+          section: "News",},{id: "news-i-served-as-program-chair-and-co-organizer-for-the-cv4dc-workshop-at-accv-2026",
+          title: 'I served as Program Chair and co-organizer for the CV4DC workshop at ACCV...',
           description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%75%6A%6A%77%61%6C.%76%65%72%6D%61@%6D%61%6E%69%70%61%6C.%65%64%75", "_blank");
+          window.open("mailto:%75%6A%6A%77%61%6C.%65%63@%6E%69%74%70.%61%63.%69%6E", "_blank");
         },
       },{
         id: 'social-github',
