@@ -1,16 +1,10 @@
-# Repository instructions for uverma.github.io
-
-- Stack: Jekyll with the al-folio theme. Default branch: main.
-- Do not edit or delete `.github/workflows/`, `CNAME` (if present), `.nojekyll`, or the `gh-pages` branch.
-- Preserve existing YAML frontmatter keys, lowercase filenames/permalinks, and BibTeX citation keys.
-- Content locations:
-  - Homepage bio and affiliation: `_pages/about.md`
-  - Top navigation bar items: controlled via `nav:` and `nav_order:` in `_pages/` (and check `_config.yml` / `_includes/header.*` if customized)
-  - News announcements: `_news/` (Markdown with YAML frontmatter: `layout: post`, `date: YYYY-MM-DD`)
-  - Publications: `_bibliography/papers.bib`
-  - Site metadata and links: `_config.yml` (and `_data/socials.yml` if present)
-- Top navigation bar preference: keep "people" and "submenus" hidden (`nav: false`), while keeping other top-level navigation pages unchanged unless requested.
-- Profile details:
-  - Name: Ujjwal Verma
-  - Affiliation: Associate Professor, Department of Electronics and Communication Engineering, National Institute of Technology (NIT) Patna, (previously at Manipal Institute of Technology / MAHE, 2014–2026)
-  - Email: ujjwal.ec@nitp.ac.in
+# Repo Rules for uverma.github.io (al-folio)
+- Stay on branch `site-update`. Do not run `git push`, `git merge`, or force-push.
+- Do NOT edit, reformat, or delete `_bibliography/papers.bib` or any existing paper PDFs inside `assets/pdf/`.
+- Do NOT reference, expect, or link to a PDF CV file (no `Ujjwal_Verma_CV.pdf` or active `cv_pdf` download link).
+- Do NOT delete or modify `CNAME`, `.nojekyll`, or unrelated existing assets/lowercase filenames.
+- Preserve existing `al-folio` front matter key names in `_config.yml`, `_pages/about.md`, and `_news/` rather than guessing keys from other template versions.
+- Before editing, hiding, or replacing any file under `_pages/` or `_news/`, extract ALL existing links (Markdown `[text](url)`, HTML `<a href="...">`, and relative `/assets/...` or internal page links).
+- Retain every existing external and internal link—either inline where the text remains, or moved to the corresponding section of `_pages/research.md`, `_pages/service.md`, or `_news/`—without dropping URLs (e.g., Ph.D. advisor webpages, ISCA Young Scientist Award news, press features, workshop links, collaborator pages).
+- Do NOT delete older `_news/` files that contain milestone or press links unless their exact URLs have been migrated into another page.
+- After each edit, output a concise summary of changed files plus a table mapping `Link Text | Original URL | New File/Location` so no links are missed. Do not commit unless asked.
