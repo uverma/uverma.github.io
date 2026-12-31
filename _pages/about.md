@@ -2,8 +2,6 @@
 layout: about
 title: About
 permalink: /
-nav: true
-nav_order: 1
 subtitle: <a href='https://www.nitp.ac.in/'>Associate Professor, Dept. of Electronics and Communication Engineering, National Institute of Technology, Patna</a>.
 
 profile:
